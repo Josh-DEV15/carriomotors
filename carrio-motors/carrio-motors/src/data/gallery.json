@@ -1,0 +1,10 @@
+[
+  { "id": "g01", "category": "Showroom", "image": "/src/assets/gallery/showroom-1.jpg", "caption": "Carrio Motors flagship showroom, Ibeju-Lekki" },
+  { "id": "g02", "category": "SUV", "image": "/src/assets/gallery/bmw-x5.jpg", "caption": "BMW X5 xDrive40i" },
+  { "id": "g03", "category": "Sports", "image": "/src/assets/gallery/bmw-m4.jpg", "caption": "BMW M4 Competition" },
+  { "id": "g04", "category": "SUV", "image": "/src/assets/gallery/audi-q7.jpg", "caption": "Audi Q7 55 TFSI" },
+  { "id": "g05", "category": "Events", "image": "/src/assets/gallery/delivery-day.jpg", "caption": "Client delivery day" },
+  { "id": "g06", "category": "Sedan", "image": "/src/assets/gallery/audi-a6.jpg", "caption": "Audi A6 45 TFSI" },
+  { "id": "g07", "category": "SUV", "image": "/src/assets/gallery/jeep-gcl.jpg", "caption": "Jeep Grand Cherokee L" },
+  { "id": "g08", "category": "Interior", "image": "/src/assets/gallery/interior-detail.jpg", "caption": "Nappa leather interior detailing" }
+]
